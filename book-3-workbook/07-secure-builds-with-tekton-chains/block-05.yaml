@@ -1,0 +1,7 @@
+data:
+  artifacts.taskrun.format: slsa/v2alpha3
+  artifacts.taskrun.storage: tekton
+  artifacts.taskrun.signer: x509
+  artifacts.pipelinerun.storage: ""
+  artifacts.oci.storage: ""
+  transparency.enabled: "false"

@@ -1,0 +1,23 @@
+name: Sign the lab image
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    steps:
+      - name: Check out the requested commit
+        uses: "actions/checkout@\
+          de0fac2e4500dabe0009e67214ff5f5447ce83dd"
+        with:
+          persist-credentials: false
+      - name: Install Cosign
+        uses: "sigstore/cosign-installer@\
+          756fe2d284c7292c4e9b62c8a28f1e5629c59532"
+        with:
+          cosign-release: v3.1.4

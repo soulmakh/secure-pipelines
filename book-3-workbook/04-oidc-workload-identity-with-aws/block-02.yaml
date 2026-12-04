@@ -1,0 +1,14 @@
+name: Observe OIDC subject
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Read selected identity metadata
+        shell: python
+        run: |

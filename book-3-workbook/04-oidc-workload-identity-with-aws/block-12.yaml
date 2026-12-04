@@ -1,0 +1,7 @@
+      - name: Check identity and the allowed operation
+        env:
+          LAB_ROLE: oidc-lab-github
+        run: |
+          aws sts get-caller-identity
+          aws iam get-role --role-name "$LAB_ROLE" \
+            --query Role.Arn --output text

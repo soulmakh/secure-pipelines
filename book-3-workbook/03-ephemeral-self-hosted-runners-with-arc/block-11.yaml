@@ -1,0 +1,14 @@
+  check-marker:
+    needs: write-marker
+    runs-on: arc-lab
+    timeout-minutes: 5
+    steps:
+      - name: Check the new context
+        run: |
+          printf 'Runner: %s\n' "$HOSTNAME"
+          if test -e /tmp/arc-lab-marker; then
+            printf '%s\n' 'FAIL: marker exists'
+            exit 1
+          fi
+          printf '%s\n' 'Local marker absent'
+          sleep 20

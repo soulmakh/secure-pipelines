@@ -1,0 +1,8 @@
+title = "Synthetic lab rule"
+
+[[rules]]
+id = "lab-canary"
+description = "Synthetic lab canary"
+regex = '''LAB_SECRET_[A-Z0-9]{24}'''
+keywords = ["LAB_SECRET_"]
+tags = ["lab", "synthetic"]

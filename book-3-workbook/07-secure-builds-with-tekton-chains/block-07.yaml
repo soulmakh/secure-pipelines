@@ -1,0 +1,14 @@
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: make-message
+  namespace: chains-lab
+spec:
+  params:
+    - name: tool-image
+      type: string
+  results:
+    - name: message_ARTIFACT_URI
+    - name: message_ARTIFACT_DIGEST
+    - name: content-base64
+  steps:

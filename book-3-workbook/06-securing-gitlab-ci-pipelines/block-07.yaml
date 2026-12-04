@@ -1,0 +1,17 @@
+simulation:
+  stage: simulation
+  timeout: 5 minutes
+  interruptible: false
+  resource_group: lab
+  environment:
+    name: lab
+    deployment_tier: testing
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+      when: manual
+  allow_failure: false
+  script:
+    - test -n "${LAB_MARKER:-}"
+    - |
+      printf '%s\n' \
+        'Simulation authorized; no deployment performed'

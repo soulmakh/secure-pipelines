@@ -1,0 +1,7 @@
+*.log
+.env
+*.key
+*.pem
+cosign.key
+cosign.pub
+.DS_Store

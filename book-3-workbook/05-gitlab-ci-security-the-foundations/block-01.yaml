@@ -1,0 +1,6 @@
+check-identity:
+  id_tokens:
+    CLOUD_ID_TOKEN:
+      aud: sts.amazonaws.com
+  script:
+    - test -n "$CLOUD_ID_TOKEN"

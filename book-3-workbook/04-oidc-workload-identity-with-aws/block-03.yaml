@@ -1,0 +1,19 @@
+          import base64
+          import json
+          import os
+          import urllib.request as http
+          env = os.environ
+          url = env['ACTIONS_ID_TOKEN_REQUEST_URL']
+          url += '&audience=sts.amazonaws.com'
+          token = env['ACTIONS_ID_TOKEN_REQUEST_TOKEN']
+          headers = {'Authorization': 'Bearer ' + token}
+          request = http.Request(url, headers=headers)
+          response = http.urlopen(request, timeout=20)
+          with response:
+              jwt = json.load(response)['value']
+          part = jwt.split('.')[1]
+          part += '=' * (-len(part) % 4)
+          payload = base64.urlsafe_b64decode(part)
+          claims = json.loads(payload)
+          for key in ('iss', 'aud', 'sub'):
+              print(key + ': ' + str(claims[key]))

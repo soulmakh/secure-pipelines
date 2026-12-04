@@ -1,0 +1,25 @@
+      - name: Log in to GHCR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$GH_TOKEN" |
+            docker login ghcr.io \
+              -u "$GITHUB_ACTOR" --password-stdin
+      - name: Build and publish
+        id: build
+        run: |
+          set -euo pipefail
+          repo="${GITHUB_REPOSITORY,,}"
+          image="ghcr.io/$repo/signature-lab"
+          tag="run-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          docker buildx build \
+            --platform linux/amd64 \
+            --provenance=false \
+            --push --tag "$image:$tag" \
+            --metadata-file build.json .
+          digest=$(jq -er \
+            '."containerimage.digest"' build.json)
+          [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+          printf 'image=%s\n' "$image" >> "$GITHUB_OUTPUT"
+          printf 'digest=%s\n' "$digest" >> "$GITHUB_OUTPUT"

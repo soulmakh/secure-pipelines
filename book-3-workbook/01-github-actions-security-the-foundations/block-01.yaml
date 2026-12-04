@@ -1,0 +1,9 @@
+permissions: {}
+
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - run: printf '%s\n' 'Validation without publication'

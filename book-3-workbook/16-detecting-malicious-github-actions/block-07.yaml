@@ -1,0 +1,9 @@
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        "*": hash-pin
+  forbidden-uses:
+    config:
+      allow:
+        - actions/checkout

@@ -1,0 +1,12 @@
+      - name: Obtain an AWS session
+        uses: >-
+          aws-actions/configure-aws-credentials@SHA
+        with:
+          aws-region: eu-west-1
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          allowed-account-ids: ${{ vars.AWS_ACCOUNT_ID }}
+          role-session-name: lab-${{ github.run_id }}
+          role-duration-seconds: 900
+          unset-current-credentials: true
+          use-existing-credentials: false
+          retry-max-attempts: 2

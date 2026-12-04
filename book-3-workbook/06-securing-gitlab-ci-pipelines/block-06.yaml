@@ -1,0 +1,12 @@
+check-variable:
+  stage: test
+  timeout: 5 minutes
+  script:
+    - |
+      if [ "$CI_COMMIT_REF_PROTECTED" = "true" ]; then
+        test -n "${LAB_MARKER:-}"
+        printf '%s\n' 'Protected marker present'
+      else
+        test -z "${LAB_MARKER:-}"
+        printf '%s\n' 'Protected marker absent'
+      fi

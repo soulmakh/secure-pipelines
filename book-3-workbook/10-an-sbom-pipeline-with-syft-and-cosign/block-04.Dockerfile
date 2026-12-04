@@ -1,0 +1,5 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+COPY app.sh /app.sh
+USER 65532:65532
+ENTRYPOINT ["/bin/sh", "/app.sh"]

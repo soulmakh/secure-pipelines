@@ -1,0 +1,16 @@
+  simulated-publication:
+    needs: validate
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: lab
+    permissions: {}
+    steps:
+      - name: Check that the marker is available
+        env:
+          LAB_MARKER: ${{ secrets.LAB_MARKER }}
+        run: |
+          test -n "$LAB_MARKER"
+          printf '%s\n' 'Simulated publication allowed'

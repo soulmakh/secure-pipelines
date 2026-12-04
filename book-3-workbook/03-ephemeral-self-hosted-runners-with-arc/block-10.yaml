@@ -1,0 +1,16 @@
+name: Observe ARC
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  write-marker:
+    runs-on: arc-lab
+    timeout-minutes: 5
+    steps:
+      - name: Write a local marker
+        run: |
+          printf '%s\n' 'not-a-secret' \
+            > /tmp/arc-lab-marker
+          printf 'Runner: %s\n' "$HOSTNAME"
+          test -f /tmp/arc-lab-marker
+          sleep 20

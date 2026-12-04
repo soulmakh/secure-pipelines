@@ -1,0 +1,1625 @@
+[
+  {
+    "lab": "01-github-actions-security-the-foundations",
+    "chapter": 1,
+    "title": "Chapter 1 — GitHub Actions Security: The Foundations",
+    "kind": "foundations",
+    "files": 3,
+    "blocks": [
+      {
+        "file": "block-01.yaml",
+        "language": "yaml",
+        "section": "Set token permissions explicitly",
+        "sha256": "d3f06a0891ca3cf42b605cb152984e0b3c179395627910dbaaecc484cf30cfd3"
+      },
+      {
+        "file": "block-02.yaml",
+        "language": "yaml",
+        "section": "Pin dependencies and review updates",
+        "sha256": "eada67e1b7f73d16a4c240ede6193c4852a2b0887e678a23dc7a3462810502e7"
+      },
+      {
+        "file": "block-03.yaml",
+        "language": "yaml",
+        "section": "Keep contribution text out of generated scripts",
+        "sha256": "2a1224d4e9eb8d798ad690334b710ab556736455342325b6276755ccf5f8aa19"
+      }
+    ]
+  },
+  {
+    "lab": "02-hardening-github-actions-workflows",
+    "chapter": 2,
+    "title": "Chapter 2 — Lab: Hardening GitHub Actions Workflows",
+    "kind": "lab",
+    "files": 11,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prerequisites and scope",
+        "sha256": "eeac4c45caa58eb01c05c8cbf5f7229b2e65c5ec2f75dfe8f08f49dad442675b"
+      },
+      {
+        "file": "block-02.py",
+        "language": "python",
+        "section": "Step 1 — Give the workflow a real test",
+        "sha256": "ba1a531f581d2e6094e978ed6f7aca7a8d92eeb62c6e7ad73ee692f7f18bc772"
+      },
+      {
+        "file": "block-03.py",
+        "language": "python",
+        "section": "Step 1 — Give the workflow a real test",
+        "sha256": "8d7e231b06d93cc1a502642c8c657a0d12a02c94de6b69de86d97bcc9ed993f3"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Step 1 — Give the workflow a real test",
+        "sha256": "b827a9eb14695080d10f08e6ec8df6ccaa0456f2c5f9fe5a64e4ae3938c3b928"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Step 2 — Select and verify an action revision",
+        "sha256": "1f9c059bab6fcce8e465e6e587a1f38ac895caeabe24724558dea03ab5b0dd08"
+      },
+      {
+        "file": "block-06.yaml",
+        "language": "yaml",
+        "section": "Step 3 — Assemble the validation workflow",
+        "sha256": "06291484d0cd11f763f9775044ca53c34e511486307ef59d3f54d49687fb13cd"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "Step 3 — Assemble the validation workflow",
+        "sha256": "6c41e1d8f8959afb895a3c5ed107264beb89418fd53d00ac805945dae682eb9e"
+      },
+      {
+        "file": "block-08.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Observe a denied write",
+        "sha256": "05e83b6977662dca63f3690807f00ab40fb29ec40abee0f8d57d464a82e0cb3e"
+      },
+      {
+        "file": "block-09.yaml",
+        "language": "yaml",
+        "section": "Step 5 — Isolate a dummy secret",
+        "sha256": "0e412910f9533b09b94d8cce54bc3b9920066a80076890000d6dc0c06873d973"
+      },
+      {
+        "file": "block-10.yaml",
+        "language": "yaml",
+        "section": "Step 7 — Maintain the controls",
+        "sha256": "eada67e1b7f73d16a4c240ede6193c4852a2b0887e678a23dc7a3462810502e7"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Step 7 — Maintain the controls",
+        "sha256": "32f337e4a56a73060e985667b5c1cf9fbd3f93d444be20ac35967489b7d95b63"
+      }
+    ]
+  },
+  {
+    "lab": "03-ephemeral-self-hosted-runners-with-arc",
+    "chapter": 3,
+    "title": "Chapter 3 — Lab: Ephemeral Self-Hosted Runners with ARC",
+    "kind": "lab",
+    "files": 14,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Step 1 — Create an identifiable cluster",
+        "sha256": "56bc32948b0151bb84f27faf2e442bae960db1a25d3d477fdf76266f0a833462"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Step 1 — Create an identifiable cluster",
+        "sha256": "fcd43c0ba92f196da33abee2b5a84e9ca0f3d2ecf1a41edaeeaa7ee77222cc45"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Step 2 — Register the GitHub identity",
+        "sha256": "807ffb2eb049c4d1c2fc4a2764820399215e04cd10e6fc39dc3bee1d3d85ce28"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Step 2 — Register the GitHub identity",
+        "sha256": "a10e1d9387745067604085d020a335ce30feb0dc4a9618390932fdae904a9a7d"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Step 3 — Install the versioned OCI charts",
+        "sha256": "b15b45ccf89ab310bea4fe7a94aa0a0c84f3d1e901cc18cc61646966817b0af8"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Step 3 — Install the versioned OCI charts",
+        "sha256": "416a7b560ccbac21c197b2d82ddd88d7d9c07a64ca5e46b9f90a676048835b08"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "Step 3 — Install the versioned OCI charts",
+        "sha256": "59fecf6cc0f06867e4b57a608d997f5efeb7091e1ffeaec20555c5a1a3cc89ac"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Step 3 — Install the versioned OCI charts",
+        "sha256": "b932256961bcb3005a16357efb8913a55c3ed3830275bf44a364e322dabdbc32"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Step 3 — Install the versioned OCI charts",
+        "sha256": "9b170d876eabec1c64f1ddfb921cddf09e20340e26a8e89775db3ddf416fa6a0"
+      },
+      {
+        "file": "block-10.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Observe two successive jobs",
+        "sha256": "a0a7402101749643a6f761636c8098666781677a112761a7b5f5d7ac4bd3fa50"
+      },
+      {
+        "file": "block-11.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Observe two successive jobs",
+        "sha256": "16b940e66e543b3269beba7c7c7bc6dd993d4ea3306a023fb4515ef834bf7da9"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Step 4 — Observe two successive jobs",
+        "sha256": "8d06b131fe65d2e7290d7ec255f4ee2f152a87c937618dabe52509aa78b3ca25"
+      },
+      {
+        "file": "block-13.yaml",
+        "language": "yaml",
+        "section": "Step 6 — Exercise the capacity limit",
+        "sha256": "450c4ee8c2dade85787314e02bfb7b15fe78ae83fb2e64129d42d6c81b7fd53e"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Cleanup and retained evidence",
+        "sha256": "d3b547d40c39128e4837b29a9caeb35ad32eba89c7d99324c795512926866eab"
+      }
+    ]
+  },
+  {
+    "lab": "04-oidc-workload-identity-with-aws",
+    "chapter": 4,
+    "title": "Chapter 4 — Lab: OIDC Workload Identity with AWS",
+    "kind": "lab",
+    "files": 15,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prerequisites and parameters",
+        "sha256": "0ba7ee4ef0022f1731db3ebf5595057de5938715a454be2fafc7d2cb63ae7d2e"
+      },
+      {
+        "file": "block-02.yaml",
+        "language": "yaml",
+        "section": "Step 1 — Observe the actual subject",
+        "sha256": "d1d5dc6a561a8cee74d223624ecee037a6ead350929e5911a25f1a4e0bfd89f3"
+      },
+      {
+        "file": "block-03.yaml",
+        "language": "yaml",
+        "section": "Step 1 — Observe the actual subject",
+        "sha256": "26577ba76fae2b041c8480ecc37a53e8688eb81604d0c115d6bc08127ba08ccc"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Step 2 — Find or create the provider",
+        "sha256": "fe434d01b3065fa08947f7abfc0a9782955c75fa366eee63667a6d36d2bb5f43"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Step 2 — Find or create the provider",
+        "sha256": "9bc3d55c0903c862557465fc2c1b2cef7886096cb46f061496b3929e9eda35e0"
+      },
+      {
+        "file": "block-06.py",
+        "language": "python",
+        "section": "Step 3 — Generate exact trust and minimal permissions",
+        "sha256": "f59b7006ebd699cc74cc02f673d98822a88a910aeab62877977bf6132a4bec9d"
+      },
+      {
+        "file": "block-07.py",
+        "language": "python",
+        "section": "Step 3 — Generate exact trust and minimal permissions",
+        "sha256": "92df1966599cb62ed8244f5170f0e2179122ff954e63695f7e98c83191275a54"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Step 3 — Generate exact trust and minimal permissions",
+        "sha256": "6a11ca5544663f95b735b91be352767e17b6161c276fd5bb666f8f894e935680"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Step 4 — Configure the authentication workflow",
+        "sha256": "538cf7d0a1af00186fe4bccb6939e0028ca52c087c9f240ffe864cf5657c45fb"
+      },
+      {
+        "file": "block-10.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Configure the authentication workflow",
+        "sha256": "255a5149762d1596e22787abb2b833da573689925b453098bda4022eefeca113"
+      },
+      {
+        "file": "block-11.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Configure the authentication workflow",
+        "sha256": "d8e3965b4ac2d356cd4ec574daf401a2e92054378107b49710837c1c6a24e739"
+      },
+      {
+        "file": "block-12.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Configure the authentication workflow",
+        "sha256": "0c6616647ebf11b2a4664fb584487643496b10aa6a79c3f1eb2324fa24d218ef"
+      },
+      {
+        "file": "block-13.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Configure the authentication workflow",
+        "sha256": "02d7130ca159751bed52189a7b67e65cd401cc0dca16c4e66f674b60376dedf5"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Step 6 — Correlate AWS and GitHub evidence",
+        "sha256": "ab63c5ddb27055907e950d9709d21aaf45ef647f5731013c226713440aa2b71e"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Migration and cleanup",
+        "sha256": "34d78b7aef4f9743e9f68d22a868aade75c28aeefe316216245bf096e59602aa"
+      }
+    ]
+  },
+  {
+    "lab": "05-gitlab-ci-security-the-foundations",
+    "chapter": 5,
+    "title": "Chapter 5 — GitLab CI Security: The Foundations",
+    "kind": "foundations",
+    "files": 2,
+    "blocks": [
+      {
+        "file": "block-01.yaml",
+        "language": "yaml",
+        "section": "Use workload identity with a narrow role",
+        "sha256": "fab2f185fdfa38c1ec04e04b9d6440ebcdf86afdd9820e0ba611e85c49a50949"
+      },
+      {
+        "file": "block-02.yaml",
+        "language": "yaml",
+        "section": "Bind approval to the release candidate",
+        "sha256": "4c2dbf4af385f477d73b7a9b8c3b4d3a13473afd1ff652dee9c216292b63d980"
+      }
+    ]
+  },
+  {
+    "lab": "06-securing-gitlab-ci-pipelines",
+    "chapter": 6,
+    "title": "Chapter 6 — Lab: Securing GitLab CI Pipelines",
+    "kind": "lab",
+    "files": 13,
+    "blocks": [
+      {
+        "file": "block-01.py",
+        "language": "python",
+        "section": "Step 1 — Prepare a program that can fail a test",
+        "sha256": "502dbbd6c2035f337ae20e586c850e12cfeb1f7cee0d8c14d84c9c58492e53df"
+      },
+      {
+        "file": "block-02.py",
+        "language": "python",
+        "section": "Step 1 — Prepare a program that can fail a test",
+        "sha256": "35474535a033a6936bbb62cf3164f00658ed0548c3f046e1a0f3cd96b32a3a77"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Step 1 — Prepare a program that can fail a test",
+        "sha256": "0be59fa7c5597e86c22f4200b02c0fdb5bb23d9c19ed36e2f20dfd0181aa0890"
+      },
+      {
+        "file": "block-04.yaml",
+        "language": "yaml",
+        "section": "Step 2 — Assemble the validation pipeline",
+        "sha256": "3bf72daf85e369fd92c3ce350213baac8b5f9105c519fd10eeaabd78d2c461bc"
+      },
+      {
+        "file": "block-05.yaml",
+        "language": "yaml",
+        "section": "Step 2 — Assemble the validation pipeline",
+        "sha256": "b22a4e820ddbf150ce78794a2ce1f93fd948e3a3a8a8aecbd2cb7a471d374662"
+      },
+      {
+        "file": "block-06.yaml",
+        "language": "yaml",
+        "section": "Step 2 — Assemble the validation pipeline",
+        "sha256": "c829d2bfc9b28ccbe821b1d32b27bd43f783477af24b135b11fb2eb20901ee7c"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "Step 4 — Add a clearly identified manual gate",
+        "sha256": "e03181c4cd7b2fddfc8e41866d9fb7aff3cbb6f92d3718e22f1083c056908b3a"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Step 5 — Verify protected-runner eligibility",
+        "sha256": "1c4ce5c777ea1e4d289e68cc520c998a2e4d84bc904aea5ea4b109ab463c8b8d"
+      },
+      {
+        "file": "block-09.yaml",
+        "language": "yaml",
+        "section": "Step 5 — Verify protected-runner eligibility",
+        "sha256": "c7c406722695870f15aa4025f2e794c7ad29a13e95c4a10f2eb41f6fd644b84a"
+      },
+      {
+        "file": "block-10.py",
+        "language": "python",
+        "section": "Step 6 — Test allowed and denied cross-project access",
+        "sha256": "c47b242a3e5368064595640f9e07939a0339589bf6d35725ea00db1c99280ce3"
+      },
+      {
+        "file": "block-11.py",
+        "language": "python",
+        "section": "Step 6 — Test allowed and denied cross-project access",
+        "sha256": "adace159b426a374440c928b250b372549168f060642eab5f9cfbf854ba96862"
+      },
+      {
+        "file": "block-12.py",
+        "language": "python",
+        "section": "Step 6 — Test allowed and denied cross-project access",
+        "sha256": "8960c020f4ae3a723ec8d8ea2c371ef39ce430bdf9d756be436cb227dd6b5373"
+      },
+      {
+        "file": "block-13.yaml",
+        "language": "yaml",
+        "section": "Step 6 — Test allowed and denied cross-project access",
+        "sha256": "dd6e4f7c014997467932f19d2f2b40cf3853f59fe73cec327e7c8340d8b1a777"
+      }
+    ]
+  },
+  {
+    "lab": "07-secure-builds-with-tekton-chains",
+    "chapter": 7,
+    "title": "Chapter 7 — Lab: Secure Builds with Tekton Chains",
+    "kind": "lab",
+    "files": 16,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare a disposable cluster",
+        "sha256": "1b293e911aed89d555e5ef148418682d5f27f4e85fac6105562170818bbbf8ad"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Prepare a disposable cluster",
+        "sha256": "0e61eb6be82b3fe3f43d1db41a0bde3c2be96b5c77d29db79a7edf789ae15864"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Configure the signer and evidence format",
+        "sha256": "82deadeb9e238084c94dcce2b2a74ec96ce1d0df962903bd7ea5a9fac4b5bce3"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Configure the signer and evidence format",
+        "sha256": "56b86bb7f623982eea2e20d7783e848964593bc533a9d6fe686976b487963082"
+      },
+      {
+        "file": "block-05.yaml",
+        "language": "yaml",
+        "section": "Configure the signer and evidence format",
+        "sha256": "cacb7ba17d03464ebb8f6de16ed4971cca23f5960365683dd6f3995654684328"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Configure the signer and evidence format",
+        "sha256": "16e5c4eef2c9254a313722533f046032ff0304c82de9e4733b40b7222309e071"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "Build a file and declare its digest",
+        "sha256": "944350b88f7808f5bc2a819a6bf1dff19d08b442341f66c5e5a1cf603ec5e28b"
+      },
+      {
+        "file": "block-08.yaml",
+        "language": "yaml",
+        "section": "Build a file and declare its digest",
+        "sha256": "1458ba3d936ebdbe67b65d40bf944d42eb712c103f9b61d5ecf5a57444fb97f5"
+      },
+      {
+        "file": "block-09.yaml",
+        "language": "yaml",
+        "section": "Build a file and declare its digest",
+        "sha256": "e7a5a0bfd8810c4f00476cbf44e763e60c3c08c70ad4a3decdffc4d39d5df97e"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Run the task and retain its identity",
+        "sha256": "c4ef31e338f8403bba01e5b5ab0c1310338bee4bb4ac2b70dbec3399b56a5782"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Run the task and retain its identity",
+        "sha256": "e0875a575aa98547b7b4d082536ba0f0ba79526e3c7365cebeffb41d73495960"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Run the task and retain its identity",
+        "sha256": "d3827da45baaaaf31f59827f1bc30154439b518837171e9a5debcea293138c1b"
+      },
+      {
+        "file": "block-13.py",
+        "language": "python",
+        "section": "Retrieve the artifact and attestation",
+        "sha256": "2a3e871e473ca671a827f6303fbe6a079e7ed4d5a9f62ae03b95f3a246b5d1da"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Verify signature and subject together",
+        "sha256": "c660091df36c12fb860c64e7625167ea04a5c538b38c54930d80bff0a29da43f"
+      },
+      {
+        "file": "block-15.py",
+        "language": "python",
+        "section": "Verify signature and subject together",
+        "sha256": "788e664cb8f8da163300e68bceb6f0aa566a02e670810747133c24a28a98ea24"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "Cleanup and review",
+        "sha256": "d19e00a2595e6ea6210febac5cd63b0777d026b962d20b2b11473ea9a8bc7e37"
+      }
+    ]
+  },
+  {
+    "lab": "08-signing-images-with-cosign",
+    "chapter": 8,
+    "title": "Chapter 8 — Lab: Signing Images with Cosign",
+    "kind": "lab",
+    "files": 15,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare the repository and tools",
+        "sha256": "2f498c6aa28305caf857f4b51a45f75cf0dd877decf3cf548839c6529638efce"
+      },
+      {
+        "file": "block-02.txt",
+        "language": "text",
+        "section": "Create a minimal image",
+        "sha256": "eea35589c0c53b15783e4c3d1a577c1253ddc2b99a8c6bfb09e3887eb64708d3"
+      },
+      {
+        "file": "block-03.Dockerfile",
+        "language": "dockerfile",
+        "section": "Create a minimal image",
+        "sha256": "9765b19131ea6bfe05342de3ae87d7bc34c1dd212cc496711385eb2a9c00492f"
+      },
+      {
+        "file": "block-04.txt",
+        "language": "text",
+        "section": "Create a minimal image",
+        "sha256": "62f950f7f4552be256e8a4b6e06b71b6b9e729e8f7bcd8b7651c4f20a62f76ee"
+      },
+      {
+        "file": "block-05.yaml",
+        "language": "yaml",
+        "section": "Build and sign in GitHub Actions",
+        "sha256": "6cacfd24c9feec64012900ae2e7e0e8df7ba0f61ed7d9da86cc563eef8a2bb30"
+      },
+      {
+        "file": "block-06.yaml",
+        "language": "yaml",
+        "section": "Build and sign in GitHub Actions",
+        "sha256": "0f91a17685e88b5e787992ec23971e48929e57bbc68c4905039e66a4cf3cafa3"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "Build and sign in GitHub Actions",
+        "sha256": "9acaa1c93f383c01dcdac209f7590ddb8c52a2b4e6c474ce10f91ae00d141f8a"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Run and record the result",
+        "sha256": "539b82be478ed63ea3148380552495038bf15872d7665bfced680d24b625b80c"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Verify from an independent consumer",
+        "sha256": "84e574f8717a822f514dd8d6601893f1ca38e60e818e00e101a99129358b0bdf"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Verify from an independent consumer",
+        "sha256": "ac9d0a04ce765aa4bd578954eaf26131a1481c22ec23509d7f71d6e4bb177cb8"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Verify from an independent consumer",
+        "sha256": "78f5c4101446fa986de092a8cbb6266d8ff37181feb76ee76a9963f95638d8fa"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "A different identity",
+        "sha256": "db663396836c97480367a47ceabf35a4d165b4ec338a6974c6213c930948e9d8"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "A mutable reference",
+        "sha256": "772959a7ae4102de5f16746343123a6f096c57c9172be932286c1bbef908ceef"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "A distinct unsigned artifact",
+        "sha256": "09ef3b339063e7d362fcf7f80566194af2adb9ce59e5c9a0e57e974df209ad09"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Compare a local-key signature",
+        "sha256": "63adea4d72e9fb862e400bb39c7fb17d1e6fc1da19a9278293dd0fece380c841"
+      }
+    ]
+  },
+  {
+    "lab": "09-generating-and-verifying-slsa-provenance",
+    "chapter": 9,
+    "title": "Chapter 9 — Lab: Generating and Verifying SLSA Provenance",
+    "kind": "lab",
+    "files": 14,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare the experiment",
+        "sha256": "cadb691177a497a04e7e0d71c43599458b8ad9d64142f4e22dd517b790ab622e"
+      },
+      {
+        "file": "block-02.yaml",
+        "language": "yaml",
+        "section": "Produce a provenance attestation",
+        "sha256": "f0826096bf7e49afb4525687ddcd68d8ae223da3f61b2cf6e8944c2e9bf5cd2d"
+      },
+      {
+        "file": "block-03.yaml",
+        "language": "yaml",
+        "section": "Produce a provenance attestation",
+        "sha256": "4fb3b4da28ecd72f40ba3a73c40016376908867c3fba2f36f2a0175d7824385e"
+      },
+      {
+        "file": "block-04.yaml",
+        "language": "yaml",
+        "section": "Produce a provenance attestation",
+        "sha256": "7225dbe776d2c5b998966e760dc74b3974e2bdb91334dd5c97b984d50b3281c7"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Select the source revision before running",
+        "sha256": "fbd95b0d46ce698abe688e843f78573ec29fbb512b1c8231038cd3591ee942d2"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Build the consumer check",
+        "sha256": "6c65f7a798e916dcc228c26c2d5ccc0666d9b238521f4439c4ce7fc96c306d9d"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Build the consumer check",
+        "sha256": "0cd3c820e16905119bc5e54693d35fd38d9bca191fed8f6a0ad20f1c3d1cb0b5"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Build the consumer check",
+        "sha256": "76013d777850659754550573b456d83671b68d07caef269dcc3d21c7156d2cea"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Build the consumer check",
+        "sha256": "1a8660cbfdf79d4aac2c4e170390277eb5e2e1aafd420860cbce7c0db7609e59"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Interpret the authenticated claim",
+        "sha256": "99d4f1fd110c8365bfa1b5d16aa1701ccd78279289294432bfec4c9484ea5fc7"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Verify both distribution paths",
+        "sha256": "c9dbba6af9ef0e6cadada55eafd1d4130154ff42701ac4444bfb22ac121bd733"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Verify both distribution paths",
+        "sha256": "3673475bd4f7170345c1f4770f2d850f867fa72efe03d2648f0ee55552c8ec51"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Test rejection",
+        "sha256": "8a62d2e9d61119e4693caba15399e46b268f25cafe390372959b52026c4f18a1"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Test rejection",
+        "sha256": "010a4b0c41ba7cb29728c748cd1837ba15ae0a1d726d7f73877a43dcb5b92288"
+      }
+    ]
+  },
+  {
+    "lab": "10-an-sbom-pipeline-with-syft-and-cosign",
+    "chapter": 10,
+    "title": "Chapter 10 — Lab: An SBOM Pipeline with Syft and Cosign",
+    "kind": "lab",
+    "files": 21,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare tools and a known target",
+        "sha256": "25fc9e432742236957c3a553e456bbc655a861a87d1a240ce61674df92a966a8"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Prepare tools and a known target",
+        "sha256": "cadd61bc1a975a28fd8a45fb81deb93cef5adc5bc61f6565e0cba41ba932263c"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "sh",
+        "section": "Prepare tools and a known target",
+        "sha256": "4a485d706daa62503beac328c9c4feb81bb03fb555b3694f87aecab0bec0c703"
+      },
+      {
+        "file": "block-04.Dockerfile",
+        "language": "dockerfile",
+        "section": "Prepare tools and a known target",
+        "sha256": "249c94d9947cf89aeae87d83c5e5e4e4c92f1b68981eb1c4bb57eeea6e3bab05"
+      },
+      {
+        "file": "block-05.txt",
+        "language": "text",
+        "section": "Prepare tools and a known target",
+        "sha256": "f11c9573503336361525dee5bef730f3c45dca7c69a28a763b674df91474b6b7"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Prepare tools and a known target",
+        "sha256": "c7388d41af730b8d51224fe1a93f5d96b226dd7a1d30998861188c853b9459c5"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Generate one inventory in several formats",
+        "sha256": "d5da7b5089b5787df18bea3577e8e29e47556ee0278c4b8d662217fadf594742"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Generate one inventory in several formats",
+        "sha256": "f59b07e4ee6423efef3ba5e3ea89a2a8570e0591321de1d7a408b09984be5e86"
+      },
+      {
+        "file": "block-09.txt",
+        "language": "jq",
+        "section": "Define a simple content check",
+        "sha256": "e97670add6f212ac48f77c422423dd7719dbc843cb086ce62d529f25482b93a0"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Define a simple content check",
+        "sha256": "3a91e3afebf0ad066a07ea0571354fcde0fbf46eb9c94350a4a933ca665d7538"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Attest the SBOM as a predicate",
+        "sha256": "cb894336967a806efcd7341471f17060d852fac4c552002c9e1880682e53008d"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Attest the SBOM as a predicate",
+        "sha256": "a983d2713b7aa888a4530654d029e70a530a4f918f744cff067972fe75e49a8d"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Verify before consuming the inventory",
+        "sha256": "3a96e156986820d4707a4b7f9b743b411dac23707a1e366e08202cce824ed583"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Verify before consuming the inventory",
+        "sha256": "f2b762a322c9870147b1716650717f5aa3d1993a0269382530022a7f67ec62fa"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Verify before consuming the inventory",
+        "sha256": "a6165a1454d5b48e357350d3b41e702b3053dd8a426105c37392e24da494947d"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "Verify before consuming the inventory",
+        "sha256": "df8a3c23d4a43f1a4044d8de7e34b7da71cad60d35bbefc2961ae2c91b86da15"
+      },
+      {
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Scan the authenticated inventory",
+        "sha256": "65c24da840141ed392f24b0120c41b19ea0336a4eb709a5cbe79a30458a6f4cc"
+      },
+      {
+        "file": "block-18.sh",
+        "language": "bash",
+        "section": "Scan the authenticated inventory",
+        "sha256": "dd1bf4df1412de799224b7fb941189a5de5d1f6f97d06dfc2747f6b20d590768"
+      },
+      {
+        "file": "block-19.sh",
+        "language": "bash",
+        "section": "Scan the authenticated inventory",
+        "sha256": "10afe79821b6f47fbba567965ba6f6da8e4b134516ae6b977ced4aa2b0e257f7"
+      },
+      {
+        "file": "block-20.sh",
+        "language": "bash",
+        "section": "Test rejection and omissions",
+        "sha256": "7cde11dbc8d0f3f0de1c928ed16cab768eb6a16f9cc669557bd783edb4ad1f4a"
+      },
+      {
+        "file": "block-21.sh",
+        "language": "bash",
+        "section": "Compare releases and integrate with CI",
+        "sha256": "117600af5e86436ecfceeb013f9aff06022d437fb339cc1c4fb105b7a5f9aac4"
+      }
+    ]
+  },
+  {
+    "lab": "11-reproducible-container-builds",
+    "chapter": 11,
+    "title": "Chapter 11 — Lab: Reproducible Container Builds",
+    "kind": "lab",
+    "files": 18,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prerequisites and fixed inputs",
+        "sha256": "e2c476a92aeb6cc167c79348c389273c41b370036eeab019f76132a94260d894"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Prerequisites and fixed inputs",
+        "sha256": "6cdfe447c6693a8b77bbd5657f4b35a693eb67603ec4f475880520377993cece"
+      },
+      {
+        "file": "block-03.go",
+        "language": "go",
+        "section": "Create a controlled example",
+        "sha256": "de211d63deae707cb72fb803f76187012647836446e900615f545635da06eba9"
+      },
+      {
+        "file": "block-04.txt",
+        "language": "text",
+        "section": "Create a controlled example",
+        "sha256": "c9f18ee90a5c3a1aaf70e37508a5fa67fc081090683b3fecb123f3251140ac23"
+      },
+      {
+        "file": "block-05.Dockerfile",
+        "language": "dockerfile",
+        "section": "Create a controlled example",
+        "sha256": "ec81e9486c825d3abd6f65527d728d6f1a447a161c07f6913e1fa05d8bada8d4"
+      },
+      {
+        "file": "block-06.Dockerfile",
+        "language": "dockerfile",
+        "section": "Create a controlled example",
+        "sha256": "fd350867531122a697ebffccdd4bd308f6979387a64f49f84f4a3833a3e31768"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Build with explicit export settings",
+        "sha256": "5077d2bb4a7f3df36cbec545bc7e95e87512aa44238fe18505f2881c97cd361a"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Build with explicit export settings",
+        "sha256": "0760ba296a1269ea9564edfc3c7d4484d8f2f9d6e08a1ffd048845f905c2bb93"
+      },
+      {
+        "file": "block-09.py",
+        "language": "python",
+        "section": "Inspect the image, not its packaging",
+        "sha256": "03a40af8a5597d619b5cbf7c1fc67380013a85d9852e3781ac8864875df4aadd"
+      },
+      {
+        "file": "block-10.py",
+        "language": "python",
+        "section": "Inspect the image, not its packaging",
+        "sha256": "3eb628776c1d7d77c4ed3d871239bf1ed810aa1145c9c5f1faa6bb87208a107a"
+      },
+      {
+        "file": "block-11.py",
+        "language": "python",
+        "section": "Inspect the image, not its packaging",
+        "sha256": "a9a4d5520d77d6ff469e6569d1a7041112b24e8ac2015929af73cf2d57b1385c"
+      },
+      {
+        "file": "block-12.py",
+        "language": "python",
+        "section": "Inspect the image, not its packaging",
+        "sha256": "82f69639ae80ba30384a1ebc4f31053545c40ddcb5b6a7559434dbd68be46d97"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Record the source and create two builders",
+        "sha256": "abaa940b268a94d3723a788bb5923fb4ad8b6c0519f4d549078086c572078367"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Record the source and create two builders",
+        "sha256": "86a69153180d92297bb2c7e63ce94d59b0770f9c9e532093471d8e2e29c6b639"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Observe and explain the failure",
+        "sha256": "c080f54bf81c3fbf29e8c618ea345b5aa7b51810e8f619e2dce052860a2e0297"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "Verify the corrected recipe",
+        "sha256": "53f175e7399001258721322930ede1cbfff0e0586ca368e94d6c9373504657fd"
+      },
+      {
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Test rejection and source changes",
+        "sha256": "a8f2beeddd523f8424665903c34ac583e7605cd4d06e23ae0f379ccf203cf086"
+      },
+      {
+        "file": "block-18.sh",
+        "language": "bash",
+        "section": "Cleanup and evidence",
+        "sha256": "5b3207f451a718a9c088fd8db551af2f9286253f37080be324b6537cf2bbef8a"
+      }
+    ]
+  },
+  {
+    "lab": "12-poisoned-pipeline-execution-exploit-and-defend",
+    "chapter": 12,
+    "title": "Chapter 12 — Lab: Poisoned Pipeline Execution — Exploit and Defend",
+    "kind": "lab",
+    "files": 12,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare a disposable workspace",
+        "sha256": "10a1d5903b248c6cc111505db8a3cb2e8325cdb8ef292eb2110a8140f1d31ba5"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Exercise 1: change the definition",
+        "sha256": "48bd567302aaeae141bd588ce881f774a8d8d72c14058e5ae478d1c7fc729d5c"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Exercise 1: change the definition",
+        "sha256": "d01b62b34efb556e6b68a88b4a5736e9ede689541b404a3ea4cab05d23425584"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Exercise 1: change the definition",
+        "sha256": "80913180fda74185e549ed4a39379293b2688b55b1b9b1c2302e8ae73137371f"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Exercise 2: keep the definition, change its input",
+        "sha256": "b73b0cb83f74f8619e75bc22781c263abefe62374342d63159e419a63d48cfd9"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Exercise 2: keep the definition, change its input",
+        "sha256": "e9c9e562679b9a59a8131c06e91a3f80f453170dc6bb97bcceb04c074cff13e3"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Exercise 2: keep the definition, change its input",
+        "sha256": "ac9dd786cd52e283958cb867f199ebf1e2f0d90a0690e3e845802693b9857b70"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Exercise 2: keep the definition, change its input",
+        "sha256": "4d630e885691b9aa02f714970b8fd8502c152e73d6378bdff6b4975597b3653a"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Exercise 3: remove the inherited value",
+        "sha256": "a7fd347fb7bbb76574609e0500aea37ae9e4164d097ddd9f56a9027ecba8be62"
+      },
+      {
+        "file": "block-10.yaml",
+        "language": "yaml",
+        "section": "Exercise 4: observe GitHub workflow selection",
+        "sha256": "197d83bb91fcad8c529b86699766b47731ea4e692e317e45f98516ee2dfd57d5"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Exercise 5: give publication its own decision",
+        "sha256": "0aba71184758c8870fc80fd8173c39c39bd15facb3e6c4ab46429b5fe544d3c5"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Exercise 5: give publication its own decision",
+        "sha256": "43de2fda46d6101ba45a131cc18c83980a1fb750191bdbc01f30d8a04ec1d1ab"
+      }
+    ]
+  },
+  {
+    "lab": "13-simulating-dependency-confusion",
+    "chapter": 13,
+    "title": "Chapter 13 — Lab: Simulating Dependency Confusion",
+    "kind": "lab",
+    "files": 17,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare the tools",
+        "sha256": "d16a4cdd60a6df4d0749cf9642e79c5fee881c1bbedf9fa5f24913f5f89b80d1"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Prepare the tools",
+        "sha256": "6be3b0d620c7afd191652d1fc163752ec225d74bccd0010b4351528d64710721"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Exercise 1: create two identifiable candidates",
+        "sha256": "e9334614e40fda43ab4a10cef764cbc5d28b5c22ef5a42707f77c8742ed6905c"
+      },
+      {
+        "file": "block-04.toml",
+        "language": "toml",
+        "section": "Exercise 1: create two identifiable candidates",
+        "sha256": "5bc23658f5028fa7adc55345bad32526439e1eb880f20f9b019e0a97bf8f510d"
+      },
+      {
+        "file": "block-05.py",
+        "language": "python",
+        "section": "Exercise 1: create two identifiable candidates",
+        "sha256": "39b3f7ae8745846422ea444b2c38b8fb9198d88e3a8c13311ae7115214cff840"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Exercise 1: create two identifiable candidates",
+        "sha256": "e3af741dc4c93234d396985468ff1dbf14d4d4e97750178759b847c071bb04a2"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Exercise 1: create two identifiable candidates",
+        "sha256": "f00e4ae6552f1fd89ae565af4ff602d7a9c350181c04e8670720be8db80cfa76"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Exercise 2: serve the indexes locally",
+        "sha256": "d350b4329dc1adfca7a0a5f676ecb0785e716cfbc2caadd60f4c9beb6fd18cf7"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Exercise 2: serve the indexes locally",
+        "sha256": "0110e26a808128d9d17881a23d3d8add30a95ac4382a1aeec762a5055f42d5fb"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Exercise 3: observe mixed-index resolution",
+        "sha256": "c3e6fbc15f8865affe461796995577e62fb9561ff7e347aa6751b391af45021b"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Exercise 3: observe mixed-index resolution",
+        "sha256": "0e91a390fbab4e97667621ce1bae52f4c215312206eaaba7705991f59c756e90"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Exercise 3: observe mixed-index resolution",
+        "sha256": "61c1ea3032a2f5e15dc2b48f8ff43167433939458d5a0edaa589966207517cf6"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Exercise 3: observe mixed-index resolution",
+        "sha256": "93dc67094f2398cbdf4317cbfed8b33fa617e5b9410e4afec1efc393504204b6"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Exercise 4: restrict the source",
+        "sha256": "e80d3e178da712b52a490faa61ea6a6045f45b2d4d28ef273c271897c8335c0f"
+      },
+      {
+        "file": "block-15.py",
+        "language": "python",
+        "section": "Exercise 5: require the approved bytes",
+        "sha256": "bdf59e78c435d262d36911fbcb0c0eca75452163c846df5460329808e5fd6331"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "Exercise 5: require the approved bytes",
+        "sha256": "fef1354010a0464e302f0f07f18fcb8a024ae3fca7faae582021f54d047d9ad4"
+      },
+      {
+        "file": "block-17.txt",
+        "language": "ini",
+        "section": "Extension: apply the model to npm",
+        "sha256": "d3db68cfac9bc4e94044e8d2a5b21c443976192560907dd701c571bd291e2fed"
+      }
+    ]
+  },
+  {
+    "lab": "14-artifact-tampering-and-detection",
+    "chapter": 14,
+    "title": "Chapter 14 — Lab: Artifact Tampering and Detection",
+    "kind": "lab",
+    "files": 19,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Objective and prerequisites",
+        "sha256": "84e038b53d85cd313bbd180d95ca094f1a91912981af00afc94b40260e108413"
+      },
+      {
+        "file": "block-02.sh",
+        "language": "bash",
+        "section": "Exercise 1: prepare the local registry and images",
+        "sha256": "fd837cf15c5f297bf8c67fb88dcb1a80039ac63c07c4c8a86a0d7d29f6737a89"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Exercise 1: prepare the local registry and images",
+        "sha256": "a24df68ead4e0ef98ad0adf517e7b7e7f4a879fcced4e5a4e36a5f0353e56406"
+      },
+      {
+        "file": "block-04.Dockerfile",
+        "language": "dockerfile",
+        "section": "Exercise 1: prepare the local registry and images",
+        "sha256": "f2ddaa8246fae08717317ac25645752e06067f3b8f121a210aecd8068d26fa0a"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Exercise 1: prepare the local registry and images",
+        "sha256": "b9e04f0646cda4f1016dca7825c6fcf682e41f71ed751ce82a600cc0bf06920d"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Exercise 2: record the approved artifact",
+        "sha256": "b7296ab8284561385accb1d32bbdcac3210ec1c708bf2bb2cd44dfc8b875fdce"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Exercise 2: record the approved artifact",
+        "sha256": "e092560e65a7c545a5027cfbb74271f742a1002aaac03a45a5f94514982cdc99"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Exercise 2: record the approved artifact",
+        "sha256": "3f4af1e6c48ba3fc66c37aafa7529d598d40b0cb328b3bff65cbb954c8991ea0"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Exercise 3: replace the tag",
+        "sha256": "725bde7ad991e74bf1ea0204451485405badf6d59f37f8260280429bc06ef2f6"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Exercise 3: replace the tag",
+        "sha256": "f2e1b58dc0f16f6d3072c5143e889fd7000cde0d69358b246cd0b9ece3a206c6"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Exercise 4: change only image configuration",
+        "sha256": "e748cbc5bee17c66632637739be182b5931becd02bb300cb291de57304a619e4"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Exercise 4: change only image configuration",
+        "sha256": "08e209094c34bd723641980d2c856d110ffe4c197a24ea27ce2010996107a63e"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Exercise 5: reject an unexpected candidate",
+        "sha256": "907c6a3895a1d117b091f829766b07e7eb9296c066e0927c92f86ec7fe5dc340"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Exercise 5: reject an unexpected candidate",
+        "sha256": "71e60249c2d65ee84389230d7858c3d34ba0390ef92e03f86dab4eda98c61d37"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Exercise 5: reject an unexpected candidate",
+        "sha256": "13a48195aa79b35e778d34c5645f1d271f15b1187d05fa242eb2a9c69a4017da"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "Exercise 5: reject an unexpected candidate",
+        "sha256": "d864beb869b711a419beaf04c7c628683391b3392b643497fc2b80a1d08ddccd"
+      },
+      {
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Exercise 6: verify the content against a known key",
+        "sha256": "1f44e69062384730ade8a551c98e96037721a997299ee1826853fb13bec7f4a9"
+      },
+      {
+        "file": "block-18.sh",
+        "language": "bash",
+        "section": "Exercise 6: verify the content against a known key",
+        "sha256": "8e77cbbb99d2e49bcd7dea803ce78a11e12fadeb39c90abf00adcff633ff856d"
+      },
+      {
+        "file": "block-19.sh",
+        "language": "bash",
+        "section": "Evidence and cleanup",
+        "sha256": "8901117ea39e11e3c95482bbb083ddba34baa5d3c4d58f0a096e438f5b5af4a0"
+      }
+    ]
+  },
+  {
+    "lab": "15-detecting-and-preventing-secret-leaks",
+    "chapter": 15,
+    "title": "Chapter 15 — Lab: Detecting and Preventing Secret Leaks",
+    "kind": "lab",
+    "files": 17,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Objective and prerequisites",
+        "sha256": "23d298e90bbf8fcc6d882c3c71adca8dbe9ae35afb1f297518c0e1bdcfef8e03"
+      },
+      {
+        "file": "block-02.toml",
+        "language": "toml",
+        "section": "Exercise 1: define a predictable detector",
+        "sha256": "e27bab75efa405ae055430e126a9c73469a11c4a9266ff54450d9268eeaa51a1"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "Exercise 1: define a predictable detector",
+        "sha256": "153f64d9523f8126ef323475b24a5d78fa2c5716d838a9d84c50fcc95a1c8c3a"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "Exercise 2: scan current files",
+        "sha256": "c82b24902c69ffce52dadc5f4a06925aa872b4321e207e08b425e704e6f0091a"
+      },
+      {
+        "file": "block-05.sh",
+        "language": "bash",
+        "section": "Exercise 2: scan current files",
+        "sha256": "8bb8ac91efccca589ac76c0e70812fa15a2b70ccdb8f4d09078ee6023308cc51"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Exercise 3: compare files with history",
+        "sha256": "a20a95fed718fd94d7bc4cb4d77449eb404bc8e0bdb71befd4dabaeb1c4aa293"
+      },
+      {
+        "file": "block-07.sh",
+        "language": "bash",
+        "section": "Exercise 3: compare files with history",
+        "sha256": "4ddb001db6cd3dd524eab2b6c28ab83cd9174323f7614d2f041a454fb055566d"
+      },
+      {
+        "file": "block-08.sh",
+        "language": "bash",
+        "section": "Exercise 3: compare files with history",
+        "sha256": "2f701bb442f18e65ebe84a4cb8b147c111df3c52337cfdbc31ac2a055b1ba156"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "Exercise 4: scan what will actually be committed",
+        "sha256": "2b8ccb0075591c2d5c93976d8d1b5d998aef02bd0a2ba82198981dce8f8a7731"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "Exercise 4: scan what will actually be committed",
+        "sha256": "f735c34b2d9d2d77a2e48147a7d7a88cb7581f8d164958c8691c9e0e97383ec1"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "Exercise 4: scan what will actually be committed",
+        "sha256": "942f1d4992fa477b38fc54bb86abbc81ae07eefa8e10ae4780288f094f55b6b6"
+      },
+      {
+        "file": "block-12.sh",
+        "language": "bash",
+        "section": "Exercise 4: scan what will actually be committed",
+        "sha256": "f45614846b1ecccb5be0e83fa0295cdccb07bb063bfcc5962cf53574c7796e1b"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Test the staged-content trap",
+        "sha256": "4efcd4c997a57d344f43f2993932ee786f9b61e669e38fd811fa3ec19c33dc96"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "Test the staged-content trap",
+        "sha256": "ae0bfee8b13d82ab23333645aaeaf3216da8443c6519e32e7b7346e3654be7ab"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Exercise 5: define a blocking CI check",
+        "sha256": "cd70c84516d5662f971d57f88c85585220f608975619e56fbb443db714edf6af"
+      },
+      {
+        "file": "block-16.toml",
+        "language": "toml",
+        "section": "Exercise 6: handle exceptions deliberately",
+        "sha256": "27630a96d6c55755cc37620f3933d5cab94b1eb78a726a32e11212972525d76e"
+      },
+      {
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Optional: compare other detection layers",
+        "sha256": "78493e877da97eb365791bbbb359f7717af48956c1ca2cfe167d94327b81c0af"
+      }
+    ]
+  },
+  {
+    "lab": "16-detecting-malicious-github-actions",
+    "chapter": 16,
+    "title": "Chapter 16 — Lab: Detecting Malicious GitHub Actions",
+    "kind": "lab",
+    "files": 16,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Prepare a static-analysis workspace",
+        "sha256": "14a626b3d6848a2b25a82a26f5cce789df5cffd3e4336808888718af0fbf38eb"
+      },
+      {
+        "file": "block-02.yaml",
+        "language": "yaml",
+        "section": "1. Find unsafe interpolation",
+        "sha256": "d8e41390c40a1f81a62576912c45413337eee1197df065d6a3e22b3448ff8d8a"
+      },
+      {
+        "file": "block-03.sh",
+        "language": "bash",
+        "section": "1. Find unsafe interpolation",
+        "sha256": "db6c56e729ff69c82ad2bb5c227d98d32e127037b12d91a819f398ded5ff17ea"
+      },
+      {
+        "file": "block-04.sh",
+        "language": "bash",
+        "section": "1. Find unsafe interpolation",
+        "sha256": "f1c768e96ebfa58db55cc98e3093ab5247ccf9b12a3a14666e1f5ed3519e6297"
+      },
+      {
+        "file": "block-05.yaml",
+        "language": "yaml",
+        "section": "Pass data as data",
+        "sha256": "403b9570ae1ffcc44659a798abdc1a22c11528352322d104b7b4c54cfab76a86"
+      },
+      {
+        "file": "block-06.sh",
+        "language": "bash",
+        "section": "Pass data as data",
+        "sha256": "8adf45793064177194314e035307a80d8f47fa52097141c2d55b4b1a32f9e3f9"
+      },
+      {
+        "file": "block-07.yaml",
+        "language": "yaml",
+        "section": "2. Require an approved repository and a fixed commit",
+        "sha256": "4cee08937f940655a54befb0031fcb312324f74c7d784191cde06fcae5ffbc67"
+      },
+      {
+        "file": "block-08.yaml",
+        "language": "yaml",
+        "section": "2. Require an approved repository and a fixed commit",
+        "sha256": "af078af538528a62412540d09119e9133bf95fd6526a71c310d9f4dd15e9dfe8"
+      },
+      {
+        "file": "block-09.sh",
+        "language": "bash",
+        "section": "2. Require an approved repository and a fixed commit",
+        "sha256": "486d98333ea384543f9c5d19fc6469105da27a5dd7cc503464a6c127366f3ffe"
+      },
+      {
+        "file": "block-10.sh",
+        "language": "bash",
+        "section": "3. Resolve a real release and review its code",
+        "sha256": "6f60948ec29cb0b3e4442bd9f90df7d0cfd9c64cf5c7716057dc08761f6ed558"
+      },
+      {
+        "file": "block-11.sh",
+        "language": "bash",
+        "section": "3. Resolve a real release and review its code",
+        "sha256": "dbb0d7a1803aa9a0a8b8b33981e0d67e8831deabc73d8141bea7fec61bc94705"
+      },
+      {
+        "file": "block-12.py",
+        "language": "python",
+        "section": "4. Pin and test the allowlist",
+        "sha256": "49bce4085378de6c3f7d7a6892c5ce665f5bfa0ebc9a47d49249bdf7c46485a6"
+      },
+      {
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "4. Pin and test the allowlist",
+        "sha256": "b190b8c7bd7d746dc4ad29e09d23985c994b16ccf215f211c9dc14299a8f6ec6"
+      },
+      {
+        "file": "block-14.sh",
+        "language": "bash",
+        "section": "5. Keep failures blocking",
+        "sha256": "0bee8a0e10f95b79ac22e6d065a26f98ca348226b3df59737053591215653e25"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "5. Keep failures blocking",
+        "sha256": "6aeac0d009302c038a1b04c99f0868e76a008cb30d4dd9778bfa916a2ff23c1f"
+      },
+      {
+        "file": "block-16.yaml",
+        "language": "yaml",
+        "section": "6. Maintain approved references",
+        "sha256": "5e54c7e473646e7b15345ac8dc7749922495be1cac57135cdf3cde5e4d20911f"
+      }
+    ]
+  },
+  {
+    "lab": "17-kubernetes-policies-with-opa-conftest",
+    "chapter": 17,
+    "title": "Chapter 17 — Lab: Kubernetes Policies with OPA Conftest",
+    "kind": "lab",
+    "files": 22,
+    "blocks": [
+      {
+        "file": "block-01.sh",
+        "language": "bash",
+        "section": "Define the contract first",
+        "sha256": "fc40e0a89f6e9ae14819e1b8c446c8e142c6ae21985e9c11a9b45649bd5bba89"
+      },
+      {
+        "file": "block-02.rego",
+        "language": "rego",
+        "section": "1. Reject inputs outside the contract",
+        "sha256": "038a1c5239a31a625b731ed796649ab0384ba10ac3f2e4d834840704e04a0c6e"
+      },
+      {
+        "file": "block-03.rego",
+        "language": "rego",
+        "section": "1. Reject inputs outside the contract",
+        "sha256": "51f1c2bd1c50739408eaccc5ada46b39776444c64b50d419eaad32d9b8160d64"
+      },
+      {
+        "file": "block-04.rego",
+        "language": "rego",
+        "section": "1. Reject inputs outside the contract",
+        "sha256": "94f41dd63d8bf0a9bc47de7f4c4df3d3ecf5463970dc2556bd5b285b3f7e2e3e"
+      },
+      {
+        "file": "block-05.rego",
+        "language": "rego",
+        "section": "2. Check the image reference",
+        "sha256": "c8035fd263d053b99e35a133bed8439bb662deac94054b8ae595a4234c957357"
+      },
+      {
+        "file": "block-06.rego",
+        "language": "rego",
+        "section": "3. Require explicit privilege restrictions",
+        "sha256": "a74374f90b12c77f697be94347015d2e19a2461080a9eaa1c246ce28ee6ea67c"
+      },
+      {
+        "file": "block-07.rego",
+        "language": "rego",
+        "section": "3. Require explicit privilege restrictions",
+        "sha256": "eb3034d56da7eca7a68983a1609aeed0743fff7bad96f06cd67b8ed5356a3bf1"
+      },
+      {
+        "file": "block-08.rego",
+        "language": "rego",
+        "section": "4. Require resource limits",
+        "sha256": "0a03526ad9c07ebedc8ac62d9559cb9c16146d78cab6da5e8958a6abdc06a98f"
+      },
+      {
+        "file": "block-09.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "a2f571e6ab243f365412d78bdd919f61812fbd5de2f801933aba001db488c9f5"
+      },
+      {
+        "file": "block-10.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "7f56b0e77943639cef8d4736ed1df4f4a9da9d1c142965ef9b6f465d71651be3"
+      },
+      {
+        "file": "block-11.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "975c1cc81109ce35f5c4dcc02caee376760d7e5679bc29c1ca403ce1fd47ca95"
+      },
+      {
+        "file": "block-12.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "d84165e12efd428b38442dea4325f557c023ecfade3664aea6401072a31fb048"
+      },
+      {
+        "file": "block-13.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "b41e51202ae6ea142537df7c4a66683dad0239a81c7769ff7c64faa657174c86"
+      },
+      {
+        "file": "block-14.py",
+        "language": "python",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "b1ddac7e60de6c8511774c2fd949802437874a4dbd5d422b961f0b3879d7242e"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "49661bc21ee4c5d77f9309f90a088007b9efa4dee8d8401d863b91493ed0ff46"
+      },
+      {
+        "file": "block-16.sh",
+        "language": "bash",
+        "section": "5. Generate reproducible fixtures",
+        "sha256": "6ab7a6697e6f2db7d1ce3705bf9730fe2ca9a79d086b38d05d624035bd4cdfdf"
+      },
+      {
+        "file": "block-17.rego",
+        "language": "rego",
+        "section": "6. Test policy decisions",
+        "sha256": "7f94ee044deb107334037c3dcbc7d7458afa4b046a8f193bc704198f744b3644"
+      },
+      {
+        "file": "block-18.rego",
+        "language": "rego",
+        "section": "6. Test policy decisions",
+        "sha256": "ef2260d6d6caa454c324855962589b5832277922ee56d54d71943eb9a4adc784"
+      },
+      {
+        "file": "block-19.sh",
+        "language": "bash",
+        "section": "6. Test policy decisions",
+        "sha256": "2ec2cd880d8caa3916226e918a7650fb0fa17bcdb8d5ee2b18d9c20523c9d9b2"
+      },
+      {
+        "file": "block-20.sh",
+        "language": "bash",
+        "section": "7. Make the command fail closed",
+        "sha256": "91da9fa1ad54992e4613305685684ed7c747dbfca320028d82620655dda372cc"
+      },
+      {
+        "file": "block-21.sh",
+        "language": "bash",
+        "section": "7. Make the command fail closed",
+        "sha256": "07b15b681664d6528e6bdcf678d9d9022b92b392c249cd5c36eb06d3e4693a55"
+      },
+      {
+        "file": "block-22.sh",
+        "language": "bash",
+        "section": "7. Make the command fail closed",
+        "sha256": "0f6ba426252d16868a0c4df8c83523dae4f5a514193abef1ff0434280cfb7e6c"
+      }
+    ]
+  }
+]

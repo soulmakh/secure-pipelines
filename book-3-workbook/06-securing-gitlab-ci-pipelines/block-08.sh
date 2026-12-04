@@ -1,0 +1,1 @@
+sudo gitlab-runner register

@@ -1,0 +1,7 @@
+check-token:
+  stage: test
+  timeout: 5 minutes
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+  script:
+    - python3 scripts/check_job_token.py

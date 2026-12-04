@@ -1,0 +1,9 @@
+.spdxVersion == "SPDX-2.3" and
+(.SPDXID == "SPDXRef-DOCUMENT") and
+(.creationInfo.creators | type == "array") and
+(.creationInfo.creators | length > 0) and
+(.packages | type == "array") and
+any(.packages[];
+  .name == "busybox" and
+  (.versionInfo | type == "string") and
+  (.versionInfo | length > 0))

@@ -1,0 +1,11 @@
+name: Test AWS OIDC
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:

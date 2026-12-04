@@ -1,0 +1,11 @@
+name: Analyze only
+on: pull_request_target
+permissions: write-all
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Print title
+        run: >-
+          printf '%s\n'
+          '${{ github.event.pull_request.title }}'

@@ -1,0 +1,8 @@
+runner-refusal:
+  stage: test
+  tags: [lab-protected]
+  timeout: 1 minute
+  script:
+    - |
+      printf '%s\n' 'FAIL: protected runner was selected'
+      exit 1

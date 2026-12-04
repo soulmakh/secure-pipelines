@@ -1,0 +1,7 @@
+        #!/bin/sh
+        set -eu
+        printf '%s\n' 'Hello from Tekton' > /tmp/message
+        digest=$(sha256sum /tmp/message | cut -d' ' -f1)
+        printf '%s' 'file:///message.txt' > "$URI_PATH"
+        printf 'sha256:%s' "$digest" > "$DIGEST_PATH"
+        base64 /tmp/message > "$CONTENT_PATH"

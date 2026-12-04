@@ -1,0 +1,1 @@
+actionlint fixtures/interpolation.yml

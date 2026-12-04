@@ -1,0 +1,13 @@
+name: ARC capacity
+on: workflow_dispatch
+permissions: {}
+
+jobs:
+  occupy:
+    runs-on: arc-lab
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        batch: [1, 2, 3]
+    steps:
+      - run: sleep 30

@@ -1,0 +1,5 @@
+tests:
+  stage: test
+  timeout: 5 minutes
+  script:
+    - python3 -m unittest -v

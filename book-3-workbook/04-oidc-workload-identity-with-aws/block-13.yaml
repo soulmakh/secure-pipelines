@@ -1,0 +1,13 @@
+      - name: Expect listing roles to be refused
+        run: |
+          if aws iam list-roles --max-items 1 \
+              > roles.json 2> refusal.txt; then
+            printf '%s\n' 'FAIL: unexpected permission'
+            exit 1
+          fi
+          if ! grep -q 'AccessDenied' refusal.txt; then
+            printf '%s\n' 'FAIL: inspect another error'
+            exit 1
+          fi
+          printf '%s\n' 'Expected IAM refusal observed'
+          rm -f roles.json refusal.txt

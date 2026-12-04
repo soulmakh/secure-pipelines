@@ -1,0 +1,10 @@
+    - name: build
+      image: $(params.tool-image)
+      env:
+        - name: URI_PATH
+          value: $(results.message_ARTIFACT_URI.path)
+        - name: DIGEST_PATH
+          value: $(results.message_ARTIFACT_DIGEST.path)
+        - name: CONTENT_PATH
+          value: $(results.content-base64.path)
+      script: |

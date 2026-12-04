@@ -1,0 +1,13 @@
+      - name: Sign the published digest
+        env:
+          IMAGE: ${{ steps.build.outputs.image }}
+          DIGEST: ${{ steps.build.outputs.digest }}
+        run: |
+          set -euo pipefail
+          ref="$IMAGE@$DIGEST"
+          cosign sign --yes "$ref"
+          printf 'Signed reference: %s\n' "$ref"
+          printf '%s\n' "$ref" >> "$GITHUB_STEP_SUMMARY"
+      - name: Log out
+        if: always()
+        run: docker logout ghcr.io

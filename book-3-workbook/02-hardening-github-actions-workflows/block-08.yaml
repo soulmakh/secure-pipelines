@@ -1,0 +1,13 @@
+      - name: Expect issue creation to be refused
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          if gh api --method POST \
+            "repos/$GH_REPO/issues" \
+            -f title='LAB unexpected write permission' \
+            > issue-result.json 2> issue-error.txt; then
+            printf '%s\n' 'ERROR: issue creation allowed'
+            exit 1
+          fi
+          cat issue-error.txt
