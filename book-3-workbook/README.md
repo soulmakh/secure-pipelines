@@ -29,9 +29,9 @@ expected results and limits are in the book.
 - [Chapter 9 — Lab: Generating and Verifying SLSA Provenance](09-generating-and-verifying-slsa-provenance/README.md) — 15 excerpts
 - [Chapter 10 — Lab: An SBOM Pipeline with Syft and Cosign](10-an-sbom-pipeline-with-syft-and-cosign/README.md) — 24 excerpts
 - [Chapter 11 — Lab: Reproducible Container Builds](11-reproducible-container-builds/README.md) — 18 excerpts
-- [Chapter 12 — Lab: Poisoned Pipeline Execution — Exploit and Defend](12-poisoned-pipeline-execution-exploit-and-defend/README.md) — 12 excerpts
+- [Chapter 12 — Lab: Poisoned Pipeline Execution — Observe and Contain](12-poisoned-pipeline-execution-observe-and-contain/README.md) — 12 excerpts
 - [Chapter 13 — Lab: Simulating Dependency Confusion](13-simulating-dependency-confusion/README.md) — 18 excerpts
 - [Chapter 14 — Lab: Artifact Tampering and Detection](14-artifact-tampering-and-detection/README.md) — 19 excerpts
 - [Chapter 15 — Lab: Detecting and Preventing Secret Leaks](15-detecting-and-preventing-secret-leaks/README.md) — 17 excerpts
-- [Chapter 16 — Lab: Detecting Malicious GitHub Actions](16-detecting-malicious-github-actions/README.md) — 16 excerpts
+- [Chapter 16 — Lab: Reviewing and Pinning GitHub Actions](16-reviewing-and-pinning-github-actions/README.md) — 16 excerpts
 - [Chapter 17 — Lab: Kubernetes Policies with OPA Conftest](17-kubernetes-policies-with-opa-conftest/README.md) — 22 excerpts

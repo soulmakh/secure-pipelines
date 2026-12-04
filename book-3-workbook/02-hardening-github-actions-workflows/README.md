@@ -6,7 +6,7 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 
 | Excerpt | Language | Section |
 |---|---|---|
-| [block-01.sh](block-01.sh) | bash | Prerequisites and scope |
+| [block-01.sh](block-01.sh) | bash | Prerequisites |
 | [block-02.py](block-02.py) | python | Step 1 — Give the workflow a real test |
 | [block-03.py](block-03.py) | python | Step 1 — Give the workflow a real test |
 | [block-04.sh](block-04.sh) | bash | Step 1 — Give the workflow a real test |

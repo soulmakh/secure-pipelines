@@ -1,7 +1,6 @@
 import unittest
 from stock import available
 
-
 class StockTest(unittest.TestCase):
     def test_available(self):
         self.assertTrue(available(4, 3))

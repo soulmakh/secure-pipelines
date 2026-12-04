@@ -3,10 +3,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-
 def encoded(value):
     return json.dumps(value, sort_keys=True).encode()
-
 
 config = encoded({
     "architecture": "amd64",

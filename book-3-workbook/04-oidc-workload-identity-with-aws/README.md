@@ -6,7 +6,7 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 
 | Excerpt | Language | Section |
 |---|---|---|
-| [block-01.sh](block-01.sh) | bash | Prerequisites and parameters |
+| [block-01.sh](block-01.sh) | bash | Prerequisites |
 | [block-02.yaml](block-02.yaml) | yaml | Step 1 — Observe the actual subject |
 | [block-03.yaml](block-03.yaml) | yaml | Step 1 — Observe the actual subject |
 | [block-04.sh](block-04.sh) | bash | Step 2 — Find or create the provider |
@@ -20,4 +20,4 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-12.yaml](block-12.yaml) | yaml | Step 4 — Configure the authentication workflow |
 | [block-13.yaml](block-13.yaml) | yaml | Step 4 — Configure the authentication workflow |
 | [block-14.sh](block-14.sh) | bash | Step 6 — Correlate AWS and GitHub evidence |
-| [block-15.sh](block-15.sh) | bash | Migration and cleanup |
+| [block-15.sh](block-15.sh) | bash | Evidence and cleanup |

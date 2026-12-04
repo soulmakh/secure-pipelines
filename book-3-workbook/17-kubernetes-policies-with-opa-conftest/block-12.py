@@ -13,7 +13,6 @@ good = {
 }
 cases = {"good": good}
 
-
 def new_case(name):
     cases[name] = deepcopy(good)
     return cases[name]["spec"]["template"]["spec"]
