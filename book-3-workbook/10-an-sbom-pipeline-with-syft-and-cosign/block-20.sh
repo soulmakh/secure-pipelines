@@ -1,6 +1,6 @@
-jq 'del(.packages[] | select(.name == "busybox"))' \
-  received.spdx.json > incomplete.spdx.json
-if jq -e -f check-sbom.jq incomplete.spdx.json; then
-  echo 'ERROR: known omission accepted' >&2
-  exit 1
+mkdir -m 700 ../other-keys
+(cd ../other-keys && cosign generate-key-pair)
+if KEY=../other-keys/cosign.pub \
+  bash consume-sbom.sh "$REF"; then
+  echo 'ERROR: unexpected key accepted' >&2
 fi

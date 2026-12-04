@@ -26,4 +26,7 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-18.sh](block-18.sh) | bash | Scan the authenticated inventory |
 | [block-19.sh](block-19.sh) | bash | Scan the authenticated inventory |
 | [block-20.sh](block-20.sh) | bash | Test rejection and omissions |
-| [block-21.sh](block-21.sh) | bash | Compare releases and integrate with CI |
+| [block-21.sh](block-21.sh) | bash | Test rejection and omissions |
+| [block-22.sh](block-22.sh) | bash | Test rejection and omissions |
+| [block-23.sh](block-23.sh) | bash | Test rejection and omissions |
+| [block-24.sh](block-24.sh) | bash | Compare releases and integrate with CI |

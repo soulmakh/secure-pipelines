@@ -21,4 +21,10 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-13.py](block-13.py) | python | Retrieve the artifact and attestation |
 | [block-14.sh](block-14.sh) | bash | Verify signature and subject together |
 | [block-15.py](block-15.py) | python | Verify signature and subject together |
-| [block-16.sh](block-16.sh) | bash | Cleanup and review |
+| [block-16.sh](block-16.sh) | bash | Demonstrate rejection and identify the limits |
+| [block-17.sh](block-17.sh) | bash | Demonstrate rejection and identify the limits |
+| [block-18.sh](block-18.sh) | bash | Demonstrate rejection and identify the limits |
+| [block-19.py](block-19.py) | python | Demonstrate rejection and identify the limits |
+| [block-20.sh](block-20.sh) | bash | Demonstrate rejection and identify the limits |
+| [block-21.sh](block-21.sh) | bash | Demonstrate rejection and identify the limits |
+| [block-22.sh](block-22.sh) | bash | Cleanup and review |

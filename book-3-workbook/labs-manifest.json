@@ -106,7 +106,7 @@
     "chapter": 3,
     "title": "Chapter 3 — Lab: Ephemeral Self-Hosted Runners with ARC",
     "kind": "lab",
-    "files": 14,
+    "files": 15,
     "blocks": [
       {
         "file": "block-01.sh",
@@ -181,13 +181,19 @@
         "sha256": "8d06b131fe65d2e7290d7ec255f4ee2f152a87c937618dabe52509aa78b3ca25"
       },
       {
-        "file": "block-13.yaml",
+        "file": "block-13.sh",
+        "language": "bash",
+        "section": "Step 4 — Observe two successive jobs",
+        "sha256": "f4f60056403698d5b9369dc90e59b2943c1d6c9907cb940e026788dcc73192c6"
+      },
+      {
+        "file": "block-14.yaml",
         "language": "yaml",
         "section": "Step 6 — Exercise the capacity limit",
         "sha256": "450c4ee8c2dade85787314e02bfb7b15fe78ae83fb2e64129d42d6c81b7fd53e"
       },
       {
-        "file": "block-14.sh",
+        "file": "block-15.sh",
         "language": "bash",
         "section": "Cleanup and retained evidence",
         "sha256": "d3b547d40c39128e4837b29a9caeb35ad32eba89c7d99324c795512926866eab"
@@ -406,7 +412,7 @@
     "chapter": 7,
     "title": "Chapter 7 — Lab: Secure Builds with Tekton Chains",
     "kind": "lab",
-    "files": 16,
+    "files": 22,
     "blocks": [
       {
         "file": "block-01.sh",
@@ -500,6 +506,42 @@
       },
       {
         "file": "block-16.sh",
+        "language": "bash",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "f59b8c2ce8e43c89ac64f3fcc1883687713c596e6f139ccb7ff0aa64f58c509a"
+      },
+      {
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "1dd964266ea3d8b28f4a0ed41120d17d3bcc1e751de8da8558dd09e9e06d219d"
+      },
+      {
+        "file": "block-18.sh",
+        "language": "bash",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "2d2f47418b058dcbe69c97263059e355df16357536fd799469c82ae10daa5821"
+      },
+      {
+        "file": "block-19.py",
+        "language": "python",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "db08061e2c78d25d121f2e2b4baa4e7c8e7c415361fc6f85ead8d383da5968f0"
+      },
+      {
+        "file": "block-20.sh",
+        "language": "bash",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "182420f88d2f1802d66227350ae2046452a35bfb84bf65434e10ec2622e39f70"
+      },
+      {
+        "file": "block-21.sh",
+        "language": "bash",
+        "section": "Demonstrate rejection and identify the limits",
+        "sha256": "8d5c64e86a64dfa02a8237b6087842977bb5110fe61b1f839d8cde9bc6b8d61f"
+      },
+      {
+        "file": "block-22.sh",
         "language": "bash",
         "section": "Cleanup and review",
         "sha256": "d19e00a2595e6ea6210febac5cd63b0777d026b962d20b2b11473ea9a8bc7e37"
@@ -610,7 +652,7 @@
     "chapter": 9,
     "title": "Chapter 9 — Lab: Generating and Verifying SLSA Provenance",
     "kind": "lab",
-    "files": 14,
+    "files": 15,
     "blocks": [
       {
         "file": "block-01.sh",
@@ -695,6 +737,12 @@
         "language": "bash",
         "section": "Test rejection",
         "sha256": "010a4b0c41ba7cb29728c748cd1837ba15ae0a1d726d7f73877a43dcb5b92288"
+      },
+      {
+        "file": "block-15.sh",
+        "language": "bash",
+        "section": "Test rejection",
+        "sha256": "f6d9267b7db0f86e1f9373503e242dfc6be5f27e4d7446f03a5ea0dc208eaeb0"
       }
     ]
   },
@@ -703,7 +751,7 @@
     "chapter": 10,
     "title": "Chapter 10 — Lab: An SBOM Pipeline with Syft and Cosign",
     "kind": "lab",
-    "files": 21,
+    "files": 24,
     "blocks": [
       {
         "file": "block-01.sh",
@@ -823,10 +871,28 @@
         "file": "block-20.sh",
         "language": "bash",
         "section": "Test rejection and omissions",
-        "sha256": "7cde11dbc8d0f3f0de1c928ed16cab768eb6a16f9cc669557bd783edb4ad1f4a"
+        "sha256": "36f95b5e2e984ce42e941f97851cb3e2b96bf549c33664c183e03ca300c74c9f"
       },
       {
         "file": "block-21.sh",
+        "language": "bash",
+        "section": "Test rejection and omissions",
+        "sha256": "1738b5e2421edc6c3ab3cbb400a5b13bfeec4a40891adba5c856f481f2554ed7"
+      },
+      {
+        "file": "block-22.sh",
+        "language": "bash",
+        "section": "Test rejection and omissions",
+        "sha256": "b4cf5c54695332bb43145505067341fb81d203b1a9217544c6d47b293dddc963"
+      },
+      {
+        "file": "block-23.sh",
+        "language": "bash",
+        "section": "Test rejection and omissions",
+        "sha256": "7cde11dbc8d0f3f0de1c928ed16cab768eb6a16f9cc669557bd783edb4ad1f4a"
+      },
+      {
+        "file": "block-24.sh",
         "language": "bash",
         "section": "Compare releases and integrate with CI",
         "sha256": "117600af5e86436ecfceeb013f9aff06022d437fb339cc1c4fb105b7a5f9aac4"
@@ -1036,7 +1102,7 @@
     "chapter": 13,
     "title": "Chapter 13 — Lab: Simulating Dependency Confusion",
     "kind": "lab",
-    "files": 17,
+    "files": 18,
     "blocks": [
       {
         "file": "block-01.sh",
@@ -1135,7 +1201,13 @@
         "sha256": "fef1354010a0464e302f0f07f18fcb8a024ae3fca7faae582021f54d047d9ad4"
       },
       {
-        "file": "block-17.txt",
+        "file": "block-17.sh",
+        "language": "bash",
+        "section": "Exercise 5: require the approved bytes",
+        "sha256": "d7a651c8d730962d37a4d28a97b130787a4c83b2147676eced2476ff059bdc58"
+      },
+      {
+        "file": "block-18.txt",
         "language": "ini",
         "section": "Extension: apply the model to npm",
         "sha256": "d3db68cfac9bc4e94044e8d2a5b21c443976192560907dd701c571bd291e2fed"

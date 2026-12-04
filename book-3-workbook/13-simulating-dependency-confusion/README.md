@@ -22,4 +22,5 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-14.sh](block-14.sh) | bash | Exercise 4: restrict the source |
 | [block-15.py](block-15.py) | python | Exercise 5: require the approved bytes |
 | [block-16.sh](block-16.sh) | bash | Exercise 5: require the approved bytes |
-| [block-17.txt](block-17.txt) | ini | Extension: apply the model to npm |
+| [block-17.sh](block-17.sh) | bash | Exercise 5: require the approved bytes |
+| [block-18.txt](block-18.txt) | ini | Extension: apply the model to npm |

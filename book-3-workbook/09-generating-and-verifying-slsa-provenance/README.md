@@ -20,3 +20,4 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-12.sh](block-12.sh) | bash | Verify both distribution paths |
 | [block-13.sh](block-13.sh) | bash | Test rejection |
 | [block-14.sh](block-14.sh) | bash | Test rejection |
+| [block-15.sh](block-15.sh) | bash | Test rejection |

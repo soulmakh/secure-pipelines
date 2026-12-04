@@ -18,5 +18,6 @@ Each file is one distinct excerpt. Fragments may depend on earlier setup or belo
 | [block-10.yaml](block-10.yaml) | yaml | Step 4 — Observe two successive jobs |
 | [block-11.yaml](block-11.yaml) | yaml | Step 4 — Observe two successive jobs |
 | [block-12.sh](block-12.sh) | bash | Step 4 — Observe two successive jobs |
-| [block-13.yaml](block-13.yaml) | yaml | Step 6 — Exercise the capacity limit |
-| [block-14.sh](block-14.sh) | bash | Cleanup and retained evidence |
+| [block-13.sh](block-13.sh) | bash | Step 4 — Observe two successive jobs |
+| [block-14.yaml](block-14.yaml) | yaml | Step 6 — Exercise the capacity limit |
+| [block-15.sh](block-15.sh) | bash | Cleanup and retained evidence |
