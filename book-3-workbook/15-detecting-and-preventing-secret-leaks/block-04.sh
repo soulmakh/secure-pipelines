@@ -1,6 +1,6 @@
 if gitleaks dir . \
   --config "$lab_dir/rules.toml" \
-  --redact=100 --exit-code 1 \
+  --redact=100 --exit-code 2 \
   --report-format json \
   --report-path "$lab_dir/reports/files.json"; then
   scan_status=0

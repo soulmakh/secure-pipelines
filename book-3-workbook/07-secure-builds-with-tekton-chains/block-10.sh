@@ -16,5 +16,5 @@ run = {
         "params": [{"name": "tool-image", "value": image}],
     },
 }
-Path("run.json").write_text(json.dumps(run))
+Path("request.json").write_text(json.dumps(run))
 PY

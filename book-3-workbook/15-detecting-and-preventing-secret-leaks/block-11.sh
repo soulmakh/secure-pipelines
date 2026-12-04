@@ -4,4 +4,4 @@ if [[ ! -f "$rules" ]]; then
   exit 1
 fi
 gitleaks dir "$snapshot" \
-  --config "$rules" --redact=100 --exit-code 1
+  --config "$rules" --redact=100 --exit-code 2

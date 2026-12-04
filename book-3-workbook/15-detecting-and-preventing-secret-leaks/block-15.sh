@@ -11,4 +11,4 @@ gitleaks git "$SCAN_REPO" --log-opts='--all' \
   --config "$TRUSTED_RULES" \
   --gitleaks-ignore-path "$TRUSTED_IGNORES" \
   --ignore-gitleaks-allow \
-  --redact=100 --exit-code 1
+  --redact=100 --exit-code 2

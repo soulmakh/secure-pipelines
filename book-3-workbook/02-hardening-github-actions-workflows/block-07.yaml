@@ -1,7 +1,6 @@
     steps:
       - name: Check out the tested revision
-        uses: >-
-          actions/checkout@REPLACE_WITH_VERIFIED_SHA
+        uses: actions/checkout@SHA
         with:
           persist-credentials: false
       - name: Run the tests

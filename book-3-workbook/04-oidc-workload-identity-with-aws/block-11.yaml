@@ -1,6 +1,5 @@
       - name: Obtain an AWS session
-        uses: >-
-          aws-actions/configure-aws-credentials@SHA
+        uses: aws-actions/configure-aws-credentials@SHA
         with:
           aws-region: eu-west-1
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}

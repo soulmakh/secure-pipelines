@@ -73,7 +73,7 @@
         "file": "block-07.yaml",
         "language": "yaml",
         "section": "Step 3 — Assemble the validation workflow",
-        "sha256": "6c41e1d8f8959afb895a3c5ed107264beb89418fd53d00ac805945dae682eb9e"
+        "sha256": "1b3c423a996f8f57ab2d14d0915d326b9e4d468a0ccb720969a172c4788d1ba7"
       },
       {
         "file": "block-08.yaml",
@@ -271,7 +271,7 @@
         "file": "block-11.yaml",
         "language": "yaml",
         "section": "Step 4 — Configure the authentication workflow",
-        "sha256": "d8e3965b4ac2d356cd4ec574daf401a2e92054378107b49710837c1c6a24e739"
+        "sha256": "8ae4379af25f3a0b2678c3a91e864181992ab2c47e382373895beef80567fad4"
       },
       {
         "file": "block-12.yaml",
@@ -367,7 +367,7 @@
         "file": "block-07.yaml",
         "language": "yaml",
         "section": "Step 4 — Add a clearly identified manual gate",
-        "sha256": "e03181c4cd7b2fddfc8e41866d9fb7aff3cbb6f92d3718e22f1083c056908b3a"
+        "sha256": "a4bfe41e6ed51d9e856aaeaafece06273b255ab0346aa29ec7348a258f4d378a"
       },
       {
         "file": "block-08.sh",
@@ -472,13 +472,13 @@
         "file": "block-10.sh",
         "language": "bash",
         "section": "Step 4 — Run the task and retain its identity",
-        "sha256": "c4ef31e338f8403bba01e5b5ab0c1310338bee4bb4ac2b70dbec3399b56a5782"
+        "sha256": "0a77263596ec662247e56f4dfb9d217f10946ae680cf7e055135abcc2f6323a1"
       },
       {
         "file": "block-11.sh",
         "language": "bash",
         "section": "Step 4 — Run the task and retain its identity",
-        "sha256": "e0875a575aa98547b7b4d082536ba0f0ba79526e3c7365cebeffb41d73495960"
+        "sha256": "383465e91b77124ebbfabe57d4e35072806ff50a7ab27d0aca0b3a0d995fcd68"
       },
       {
         "file": "block-12.sh",
@@ -583,7 +583,7 @@
         "file": "block-05.yaml",
         "language": "yaml",
         "section": "Step 2 — Build and sign in GitHub Actions",
-        "sha256": "6cacfd24c9feec64012900ae2e7e0e8df7ba0f61ed7d9da86cc563eef8a2bb30"
+        "sha256": "f41cd1b963b9bc5285d12eea6f73780f5f673836e3d9e5a20b4183730555e472"
       },
       {
         "file": "block-06.yaml",
@@ -607,7 +607,7 @@
         "file": "block-09.sh",
         "language": "bash",
         "section": "Step 3 — Verify from an independent consumer",
-        "sha256": "ca769cc882efd623ef872c6caa17cea80721aee1ee4f6582d98da73b1d97fed7"
+        "sha256": "92d3477900080b554aa8cd4f386066fa212cbc16370bca292a4aa1e494768ef3"
       },
       {
         "file": "block-10.sh",
@@ -643,7 +643,7 @@
         "file": "block-15.sh",
         "language": "bash",
         "section": "Step 5 — Compare a local-key signature",
-        "sha256": "63adea4d72e9fb862e400bb39c7fb17d1e6fc1da19a9278293dd0fece380c841"
+        "sha256": "cec5dfee4ae1c42791806330bbaa21f1aac9b3b31ca8de3ceda0d9be1b2e994c"
       }
     ]
   },
@@ -664,7 +664,7 @@
         "file": "block-02.yaml",
         "language": "yaml",
         "section": "Step 2 — Produce a provenance attestation",
-        "sha256": "f0826096bf7e49afb4525687ddcd68d8ae223da3f61b2cf6e8944c2e9bf5cd2d"
+        "sha256": "117d969243e4aa37f2aa55b0ebabfec7d5222674ef87c1e50285a7c2d82a142e"
       },
       {
         "file": "block-03.yaml",
@@ -676,7 +676,7 @@
         "file": "block-04.yaml",
         "language": "yaml",
         "section": "Step 2 — Produce a provenance attestation",
-        "sha256": "7225dbe776d2c5b998966e760dc74b3974e2bdb91334dd5c97b984d50b3281c7"
+        "sha256": "0e4f6bbcc0c12ab2b124fe8e37b6030ffcc87176cd868a42ddd925f5d0839acd"
       },
       {
         "file": "block-05.sh",
@@ -688,7 +688,7 @@
         "file": "block-06.sh",
         "language": "bash",
         "section": "Step 3 — Build the consumer check",
-        "sha256": "6c65f7a798e916dcc228c26c2d5ccc0666d9b238521f4439c4ce7fc96c306d9d"
+        "sha256": "a615c21f41da5c8b5a0db07cac1e6a1b0c4fba3e0897d2317e1e8d1ba6127b9c"
       },
       {
         "file": "block-07.sh",
@@ -763,7 +763,7 @@
         "file": "block-02.sh",
         "language": "bash",
         "section": "Step 1 — Prepare tools and a known target",
-        "sha256": "10e8799b73cb60a88c33b686f1c5894135064c1addd71da8d548b224653389c8"
+        "sha256": "98833a53c26f74c15678f203092ac6cf9728b4d9842ad89478cbbdf5d4ae6251"
       },
       {
         "file": "block-03.sh",
@@ -1366,13 +1366,13 @@
         "file": "block-04.sh",
         "language": "bash",
         "section": "Step 2 — Scan current files",
-        "sha256": "c82b24902c69ffce52dadc5f4a06925aa872b4321e207e08b425e704e6f0091a"
+        "sha256": "8485e572db20259876ecc227f5c8bff485a69122b64ca369a4a10acba5acec53"
       },
       {
         "file": "block-05.sh",
         "language": "bash",
         "section": "Step 2 — Scan current files",
-        "sha256": "8bb8ac91efccca589ac76c0e70812fa15a2b70ccdb8f4d09078ee6023308cc51"
+        "sha256": "160d8241fbc468e412955e0a16c506680b28284d1ba9781ff57428a45a91f9a0"
       },
       {
         "file": "block-06.sh",
@@ -1408,7 +1408,7 @@
         "file": "block-11.sh",
         "language": "bash",
         "section": "Step 4 — Scan what will actually be committed",
-        "sha256": "942f1d4992fa477b38fc54bb86abbc81ae07eefa8e10ae4780288f094f55b6b6"
+        "sha256": "f8f793d085d3f871c32c16972db1fa3a131d0c20d0eab5410fdba51067e65b2a"
       },
       {
         "file": "block-12.sh",
@@ -1432,7 +1432,7 @@
         "file": "block-15.sh",
         "language": "bash",
         "section": "Step 5 — Define a blocking CI check",
-        "sha256": "c5366d9f0e6aedf7ae4d6740aae971a89929c8f82d2723fb9de4a9d407735aa4"
+        "sha256": "29ff7cf5c61419206c2ee568cae518eed6fdc69f9e44852dc868db790feb74a9"
       },
       {
         "file": "block-16.toml",
