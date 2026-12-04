@@ -940,7 +940,7 @@
         "file": "block-17.sh",
         "language": "bash",
         "section": "Test rejection and source changes",
-        "sha256": "a8f2beeddd523f8424665903c34ac583e7605cd4d06e23ae0f379ccf203cf086"
+        "sha256": "c09c42f2fc1d965563d32b71aaca6be05f62a7a2903512d58e51d2f8e14f57ef"
       },
       {
         "file": "block-18.sh",
@@ -1249,7 +1249,7 @@
         "file": "block-17.sh",
         "language": "bash",
         "section": "Exercise 6: verify the content against a known key",
-        "sha256": "1f44e69062384730ade8a551c98e96037721a997299ee1826853fb13bec7f4a9"
+        "sha256": "ffae9dc5e7cd6a22617c81734d55f1eecf7332ef97ffdc1154dcaf2013acfa35"
       },
       {
         "file": "block-18.sh",
