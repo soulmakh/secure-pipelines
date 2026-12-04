@@ -478,7 +478,7 @@
         "file": "block-12.sh",
         "language": "bash",
         "section": "Run the task and retain its identity",
-        "sha256": "d3827da45baaaaf31f59827f1bc30154439b518837171e9a5debcea293138c1b"
+        "sha256": "ee23c21c6ece42bed26c19543b9e6b1421e6cd83cb91d2b599edc757a37cf1b2"
       },
       {
         "file": "block-13.py",
@@ -547,7 +547,7 @@
         "file": "block-06.yaml",
         "language": "yaml",
         "section": "Build and sign in GitHub Actions",
-        "sha256": "0f91a17685e88b5e787992ec23971e48929e57bbc68c4905039e66a4cf3cafa3"
+        "sha256": "870a2e8fa330b0f2ada203f185b7dd5542d24e1b38238251735f25d150b883fd"
       },
       {
         "file": "block-07.yaml",
@@ -565,13 +565,13 @@
         "file": "block-09.sh",
         "language": "bash",
         "section": "Verify from an independent consumer",
-        "sha256": "84e574f8717a822f514dd8d6601893f1ca38e60e818e00e101a99129358b0bdf"
+        "sha256": "ca769cc882efd623ef872c6caa17cea80721aee1ee4f6582d98da73b1d97fed7"
       },
       {
         "file": "block-10.sh",
         "language": "bash",
         "section": "Verify from an independent consumer",
-        "sha256": "ac9d0a04ce765aa4bd578954eaf26131a1481c22ec23509d7f71d6e4bb177cb8"
+        "sha256": "d5ecc2b4b2d02d2aedd20f9514e8e2a6267cd517820a4cc1d8c46c66d59e11ef"
       },
       {
         "file": "block-11.sh",
@@ -595,7 +595,7 @@
         "file": "block-14.sh",
         "language": "bash",
         "section": "A distinct unsigned artifact",
-        "sha256": "09ef3b339063e7d362fcf7f80566194af2adb9ce59e5c9a0e57e974df209ad09"
+        "sha256": "62bde3e69a1a127f99c14f5cf74c3cc8600f4b4dc75ea44ac2171f0a4e3bdbb2"
       },
       {
         "file": "block-15.sh",
@@ -628,7 +628,7 @@
         "file": "block-03.yaml",
         "language": "yaml",
         "section": "Produce a provenance attestation",
-        "sha256": "4fb3b4da28ecd72f40ba3a73c40016376908867c3fba2f36f2a0175d7824385e"
+        "sha256": "6f35fb665de8ee55430613197056623281fd10773544ecbc0d22d3c88be401ec"
       },
       {
         "file": "block-04.yaml",
@@ -652,7 +652,7 @@
         "file": "block-07.sh",
         "language": "bash",
         "section": "Build the consumer check",
-        "sha256": "0cd3c820e16905119bc5e54693d35fd38d9bca191fed8f6a0ad20f1c3d1cb0b5"
+        "sha256": "2811026f0f90f92613d0ed02c95c72f53d2c79373bc826578466b741f6ef2677"
       },
       {
         "file": "block-08.sh",
@@ -715,7 +715,7 @@
         "file": "block-02.sh",
         "language": "bash",
         "section": "Prepare tools and a known target",
-        "sha256": "cadd61bc1a975a28fd8a45fb81deb93cef5adc5bc61f6565e0cba41ba932263c"
+        "sha256": "10e8799b73cb60a88c33b686f1c5894135064c1addd71da8d548b224653389c8"
       },
       {
         "file": "block-03.sh",
@@ -739,7 +739,7 @@
         "file": "block-06.sh",
         "language": "bash",
         "section": "Prepare tools and a known target",
-        "sha256": "c7388d41af730b8d51224fe1a93f5d96b226dd7a1d30998861188c853b9459c5"
+        "sha256": "2c05abadd366daeb1391889c5ab00f8e37da1b0f2675f2e0f229b9ec1e03d962"
       },
       {
         "file": "block-07.sh",
@@ -781,7 +781,7 @@
         "file": "block-13.sh",
         "language": "bash",
         "section": "Verify before consuming the inventory",
-        "sha256": "3a96e156986820d4707a4b7f9b743b411dac23707a1e366e08202cce824ed583"
+        "sha256": "ac815353bae1dd27fdc528c482abada1e5f0677c3bcf11b7eec89d9b713de3d0"
       },
       {
         "file": "block-14.sh",
@@ -850,7 +850,7 @@
         "file": "block-02.sh",
         "language": "bash",
         "section": "Prerequisites and fixed inputs",
-        "sha256": "6cdfe447c6693a8b77bbd5657f4b35a693eb67603ec4f475880520377993cece"
+        "sha256": "df9576f69980d706af590b6ffb0702c4d0f67ea548cadef88d61e2777ec486cc"
       },
       {
         "file": "block-03.go",
@@ -880,7 +880,7 @@
         "file": "block-07.sh",
         "language": "bash",
         "section": "Build with explicit export settings",
-        "sha256": "5077d2bb4a7f3df36cbec545bc7e95e87512aa44238fe18505f2881c97cd361a"
+        "sha256": "a985c2dc13ff2990a28200e7d47e4fff94b25e0b5a4f108d8c891555e19cba4f"
       },
       {
         "file": "block-08.sh",
@@ -1207,7 +1207,7 @@
         "file": "block-10.sh",
         "language": "bash",
         "section": "Exercise 3: replace the tag",
-        "sha256": "f2e1b58dc0f16f6d3072c5143e889fd7000cde0d69358b246cd0b9ece3a206c6"
+        "sha256": "6ccf57be00f257fc4616a6261010ba862a5b08e2ee83064352dd5f7c83655bd1"
       },
       {
         "file": "block-11.sh",
@@ -1330,7 +1330,7 @@
         "file": "block-10.sh",
         "language": "bash",
         "section": "Exercise 4: scan what will actually be committed",
-        "sha256": "f735c34b2d9d2d77a2e48147a7d7a88cb7581f8d164958c8691c9e0e97383ec1"
+        "sha256": "cc46be0d4ab190d6fea6113c30170fa9594389673da984e10c5ee353fccb2cea"
       },
       {
         "file": "block-11.sh",
@@ -1360,7 +1360,7 @@
         "file": "block-15.sh",
         "language": "bash",
         "section": "Exercise 5: define a blocking CI check",
-        "sha256": "cd70c84516d5662f971d57f88c85585220f608975619e56fbb443db714edf6af"
+        "sha256": "c5366d9f0e6aedf7ae4d6740aae971a89929c8f82d2723fb9de4a9d407735aa4"
       },
       {
         "file": "block-16.toml",
@@ -1465,7 +1465,7 @@
         "file": "block-14.sh",
         "language": "bash",
         "section": "5. Keep failures blocking",
-        "sha256": "0bee8a0e10f95b79ac22e6d065a26f98ca348226b3df59737053591215653e25"
+        "sha256": "8e53d9be2f148360adba2aefb5a26131e68bb1f5f80ec8e4c04a26fa9463a7a9"
       },
       {
         "file": "block-15.sh",
@@ -1606,7 +1606,7 @@
         "file": "block-20.sh",
         "language": "bash",
         "section": "7. Make the command fail closed",
-        "sha256": "91da9fa1ad54992e4613305685684ed7c747dbfca320028d82620655dda372cc"
+        "sha256": "d4114feb556e638dba88ebee1e9ce304ae084b0a8716db1cd40ad8dcf972c0b4"
       },
       {
         "file": "block-21.sh",

@@ -8,7 +8,8 @@ case "$ref" in
   *) echo 'Rejected image reference' >&2; exit 1 ;;
 esac
 digest=${ref##*@}
-[[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+[[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]] ||
+  { echo 'Rejected digest format' >&2; exit 1; }
 cosign verify-attestation \
   --key "$KEY" --type spdxjson \
   "$ref" > verified-envelopes.jsonl

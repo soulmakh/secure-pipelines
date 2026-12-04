@@ -5,6 +5,7 @@ docker buildx build \
   --tag "$IMAGE:lab-a" \
   --metadata-file build.json .
 DIGEST=$(jq -er '."containerimage.digest"' build.json)
-[[ "$DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]]
+[[ "$DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]] ||
+  echo 'Unexpected digest: stop here' >&2
 export DIGEST REF="$IMAGE@$DIGEST"
 printf '%s\n' "$REF" > image-ref.txt

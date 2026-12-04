@@ -6,4 +6,5 @@ for attempt in $(seq 1 24); do
   [ "$signed" = true ] && break
   sleep 5
 done
-[ "$signed" = true ]
+[ "$signed" = true ] ||
+  echo 'Not signed: inspect Chains before continuing' >&2

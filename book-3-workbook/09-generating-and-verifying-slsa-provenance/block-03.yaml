@@ -12,7 +12,8 @@
             --metadata-file build.json .
           digest=$(jq -er \
             '."containerimage.digest"' build.json)
-          [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+          [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]] ||
+            { echo 'Unexpected digest format' >&2; exit 1; }
           printf 'image=%s\n' "$image" >> "$GITHUB_OUTPUT"
           printf 'digest=%s\n' "$digest" >> "$GITHUB_OUTPUT"
           printf '%s@%s\n' "$image" "$digest" \
