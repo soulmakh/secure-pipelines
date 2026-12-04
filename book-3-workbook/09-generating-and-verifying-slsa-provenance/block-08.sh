@@ -1,8 +1,8 @@
 mode=${PROOF_SOURCE:-api}
-extra=()
+options=(--format json)
 case "$mode" in
   api) ;;
-  oci) extra+=(--bundle-from-oci) ;;
+  oci) options+=(--bundle-from-oci) ;;
   *) echo 'Rejected evidence source' >&2; exit 1 ;;
 esac
 gh attestation verify "oci://$ref" \
@@ -12,4 +12,4 @@ gh attestation verify "oci://$ref" \
   --source-digest "$EXPECTED_COMMIT" \
   --deny-self-hosted-runners \
   --predicate-type https://slsa.dev/provenance/v1 \
-  --format json "${extra[@]}"
+  "${options[@]}"

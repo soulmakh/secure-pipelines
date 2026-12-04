@@ -658,7 +658,7 @@
         "file": "block-08.sh",
         "language": "bash",
         "section": "Build the consumer check",
-        "sha256": "76013d777850659754550573b456d83671b68d07caef269dcc3d21c7156d2cea"
+        "sha256": "524360a4e5824081c23aa13276201faef94a6371444157bee2c9456b51a4ce1f"
       },
       {
         "file": "block-09.sh",
